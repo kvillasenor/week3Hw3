@@ -1,0 +1,14 @@
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\bin\Debug\net10.0\Week3Hw3.exe
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\bin\Debug\net10.0\Week3Hw3.deps.json
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\bin\Debug\net10.0\Week3Hw3.runtimeconfig.json
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\bin\Debug\net10.0\Week3Hw3.dll
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\bin\Debug\net10.0\Week3Hw3.pdb
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\Week3Hw3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\Week3Hw3.AssemblyInfoInputs.cache
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\Week3Hw3.AssemblyInfo.cs
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\Week3Hw3.csproj.CoreCompileInputs.cache
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\Week3Hw3.dll
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\refint\Week3Hw3.dll
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\Week3Hw3.pdb
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\Week3Hw3.genruntimeconfig.cache
+C:\Users\karen\source\repos\Week3Hw3\Week3Hw3\obj\Debug\net10.0\ref\Week3Hw3.dll
